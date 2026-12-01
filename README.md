@@ -1,38 +1,25 @@
-### Hi, I'm Umut 👋
+<div align="center">
 
-Full-stack developer from Ankara, Turkey. Final year at a vocational high school, software intern at Sağlık Bank three days a week. I take what I build all the way to release.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Umut"></picture>
 
-**[umutozturk.me](https://umutozturk.me)** · [umutozturk.mee@gmail.com](mailto:umutozturk.mee@gmail.com) · [LinkedIn](https://www.linkedin.com/in/umutttt)
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="10.790%" alt=""></picture><a href="https://umutozturk.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="23.554%" alt="language"></picture></a><a href="mailto:umutozturk.mee@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="14.866%" alt="gmail"></picture></a><a href="https://www.linkedin.com/in/umutttt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="21.159%" alt="work"></picture></a><a href="https://instagram.com/umut.ozturk0_"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="18.836%" alt="instagram"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="10.790%" alt=""></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-#### What I'm building
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-**[Prokayit](https://prokayit.com)** · field records platform for maintenance companies · *live*
-Work can't start unless the technician is on site, an inspection can't close until the device tag is scanned, and a report signed by both sides goes to the customer. Next.js, MySQL, Prisma.
+<a href="https://github.com/HIMURAw/himura-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-himura-desktop-dark.svg"><img src="assets/project-himura-desktop-light.svg" width="49%" alt="himura-desktop"></picture></a>&nbsp;<a href="https://github.com/HIMURAw/gnome-dynamic-island"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gnome-dynamic-island-dark.svg"><img src="assets/project-gnome-dynamic-island-light.svg" width="49%" alt="gnome-dynamic-island"></picture></a>
 
-**[Kapabil](https://umutozturk.me/kapabil)** · five-minute-a-day exam-prep game · *Android release in progress*
-Topics on a path of short levels, with leagues, duels and streaks. React Native, Expo.
+<a href="https://github.com/HIMURAw/defter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-defter-dark.svg"><img src="assets/project-defter-light.svg" width="49%" alt="defter"></picture></a>&nbsp;<a href="https://github.com/HIMURAw/sarsinti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sarsinti-dark.svg"><img src="assets/project-sarsinti-light.svg" width="49%" alt="sarsinti"></picture></a>
 
-**[himura-desktop](https://github.com/HIMURAw/himura-desktop)** · my own GNOME desktop, frosted glass · *daily driver*
-Take all of it or only the parts you like:
+<a href="https://github.com/HIMURAw/glass-files"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-glass-files-dark.svg"><img src="assets/project-glass-files-light.svg" width="49%" alt="glass-files"></picture></a>&nbsp;<a href="https://github.com/HIMURAw/PX-Guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-px-guard-dark.svg"><img src="assets/project-px-guard-light.svg" width="49%" alt="PX-Guard"></picture></a>
 
-| | |
-| :--- | :--- |
-| [gnome-dynamic-island](https://github.com/HIMURAw/gnome-dynamic-island) | Control center, notifications and now playing in the middle of the top bar |
-| [gnome-glass-dock](https://github.com/HIMURAw/gnome-glass-dock) | Dock with magnification, bouncing launches, badges and smart auto-hide |
-| [gnome-glass-widgets](https://github.com/HIMURAw/gnome-glass-widgets) | Desktop widgets in the same glass |
-| [glass-windows](https://github.com/HIMURAw/glass-windows) | Cut-corner window frames and Windows 11 style snap layouts |
-| [glass-files](https://github.com/HIMURAw/glass-files) | GTK 4 file manager laid out like Windows 11 Explorer |
-| [gnome-away-lock](https://github.com/HIMURAw/gnome-away-lock) | Locks the screen when you walk away |
-| [mor-theme](https://github.com/HIMURAw/mor-theme) · [mor-icons](https://github.com/HIMURAw/mor-icons) | GTK / Shell theme and icons in the same violet |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
-#### Small things
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-- **[sarsinti](https://github.com/HIMURAw/sarsinti)** · live earthquake map of Türkiye in your terminal, Braille-drawn, zero dependencies
-- **[PIXEON](https://github.com/HIMURAw/PIXEON)** · game and console store with a role-based admin panel
-- **[PX-Guard](https://github.com/HIMURAw/PX-Guard)** · Discord guard bot (anti-raid, anti-spam)
+<a href="https://umutozturk.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="umutozturk.me"></picture></a>&nbsp;&nbsp;<a href="https://prokayit.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="Prokayit"></picture></a>&nbsp;&nbsp;<a href="https://github.com/HIMURAw?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="All repositories"></picture></a>
 
-#### Tools
+<a href="https://metawka.github.io/expressive-profile/?from=HIMURAw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-Next.js · React · TypeScript · Javascript · Node.js · MySQL (Prisma, Drizzle) · React Native / Expo · Python · GNOME Shell · Linux
+</div>

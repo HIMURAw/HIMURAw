@@ -1,0 +1,527 @@
+{
+ "key": "2cad57c0",
+ "stars": 39,
+ "contributions": 4017,
+ "repos": 19,
+ "followers": 31,
+ "languages": [
+  [
+   "TypeScript",
+   2526732
+  ],
+  [
+   "JavaScript",
+   923077
+  ],
+  [
+   "CSS",
+   160646
+  ],
+  [
+   "Python",
+   147520
+  ],
+  [
+   "HTML",
+   57238
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 4,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 19,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 21,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 101,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 27,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 95,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 65,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 16,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 68,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 54,
+    "day": 1,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 60,
+  "longest": 60
+ },
+ "pins": [
+  {
+   "name": "PIXEON",
+   "url": "https://github.com/HIMURAw/PIXEON",
+   "text": "Full-stack e-commerce site (Next.js, Prisma, MySQL)",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "ecommerce",
+    "mysql",
+    "nextjs",
+    "prisma",
+    "typescript"
+   ]
+  },
+  {
+   "name": "gnome-glass-dock",
+   "url": "https://github.com/HIMURAw/gnome-glass-dock",
+   "text": "A frosted-glass dock for GNOME with macOS-style magnification, bouncing launches, badges and smart auto-hide.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "dock",
+    "glassmorphism",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux"
+   ]
+  },
+  {
+   "name": "gnome-glass-widgets",
+   "url": "https://github.com/HIMURAw/gnome-glass-widgets",
+   "text": "Desktop widgets for GNOME Shell in the same frosted glass as Dynamic Island and Glass Dock",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "glassmorphism",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux",
+    "widgets"
+   ]
+  },
+  {
+   "name": "himura-desktop",
+   "url": "https://github.com/HIMURAw/himura-desktop",
+   "text": "A frosted glass desktop for GNOME 50: dynamic island, dock, widgets, window snapping, file manager and theme. Take all of it or only the parts you like.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "desktop-environment",
+    "fedora",
+    "glassmorphism",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux"
+   ]
+  },
+  {
+   "name": "gnome-dynamic-island",
+   "url": "https://github.com/HIMURAw/gnome-dynamic-island",
+   "text": "A frosted-glass Dynamic Island for GNOME: control center, notifications and now playing in the middle of the top bar.",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "control-center",
+    "dynamic-island",
+    "fedora",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux"
+   ]
+  },
+  {
+   "name": "glass-windows",
+   "url": "https://github.com/HIMURAw/glass-windows",
+   "text": "Cut-corner glass window frames and Windows 11 style snap layouts for GNOME Shell",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux",
+    "snap-layouts",
+    "window-manager"
+   ]
+  }
+ ],
+ "all": [
+  {
+   "name": "PX-Guard",
+   "url": "https://github.com/HIMURAw/PX-Guard",
+   "text": "powerful Discord Guard Bot with anti-raid, anti-spam, and moderation features.",
+   "fork": false,
+   "stars": 19,
+   "language": "JavaScript",
+   "topics": [
+    "anti",
+    "anti-raid",
+    "discord",
+    "discord-bot",
+    "discord-guard",
+    "discord-guard-bot",
+    "discord-js",
+    "discord-js-v14",
+    "guard-bot",
+    "protection"
+   ]
+  },
+  {
+   "name": "Pixel-License",
+   "url": "https://github.com/HIMURAw/Pixel-License",
+   "text": "Discord bot that manages license keys for FiveM resources",
+   "fork": false,
+   "stars": 6,
+   "language": "JavaScript",
+   "topics": [
+    "discord-bot",
+    "fivem",
+    "javascript",
+    "license-manager"
+   ]
+  },
+  {
+   "name": "HIMURAw",
+   "url": "https://github.com/HIMURAw/HIMURAw",
+   "text": "Config files for my GitHub profile.",
+   "fork": false,
+   "stars": 6,
+   "language": null,
+   "topics": [
+    "config",
+    "github-config"
+   ]
+  },
+  {
+   "name": "DevTools-AI",
+   "url": "https://github.com/HIMURAw/DevTools-AI",
+   "text": "An AI-powered developer toolkit featuring code analysis, README generation, SQL and Regex generators, commit message creation, JSON to TypeScript conversion, and more.",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "code-analysis",
+    "developer-tools",
+    "llm",
+    "nextjs",
+    "openrouter",
+    "productivity",
+    "react",
+    "readme-generator",
+    "regex"
+   ]
+  },
+  {
+   "name": "gnome-dynamic-island",
+   "url": "https://github.com/HIMURAw/gnome-dynamic-island",
+   "text": "A frosted-glass Dynamic Island for GNOME: control center, notifications and now playing in the middle of the top bar.",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "control-center",
+    "dynamic-island",
+    "fedora",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux"
+   ]
+  },
+  {
+   "name": "Portfolio",
+   "url": "https://github.com/HIMURAw/Portfolio",
+   "text": "Source of umutozturk.me, my personal site (React, TypeScript, Vite)",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": [
+    "personal-website",
+    "portfolio",
+    "react",
+    "typescript",
+    "vite"
+   ]
+  },
+  {
+   "name": "PIXEON",
+   "url": "https://github.com/HIMURAw/PIXEON",
+   "text": "Full-stack e-commerce site (Next.js, Prisma, MySQL)",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": [
+    "ecommerce",
+    "mysql",
+    "nextjs",
+    "prisma",
+    "typescript"
+   ]
+  },
+  {
+   "name": "defter",
+   "url": "https://github.com/HIMURAw/defter",
+   "text": "Paper notebooks for Obsidian: type in animated handwriting, draw and highlight with the mouse, on ruled pages stored as plain Markdown.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "himura-desktop",
+   "url": "https://github.com/HIMURAw/himura-desktop",
+   "text": "A frosted glass desktop for GNOME 50: dynamic island, dock, widgets, window snapping, file manager and theme. Take all of it or only the parts you like.",
+   "fork": false,
+   "stars": 0,
+   "language": "Shell",
+   "topics": [
+    "desktop-environment",
+    "fedora",
+    "glassmorphism",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux"
+   ]
+  },
+  {
+   "name": "mor-icons",
+   "url": "https://github.com/HIMURAw/mor-icons",
+   "text": "Papirus recoloured to the Mor violet",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "gnome",
+    "icon-theme",
+    "linux",
+    "papirus"
+   ]
+  },
+  {
+   "name": "mor-theme",
+   "url": "https://github.com/HIMURAw/mor-theme",
+   "text": "GTK + GNOME Shell theme from the Dynamic Island palette",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "gnome",
+    "gnome-shell-theme",
+    "gtk-theme",
+    "linux"
+   ]
+  },
+  {
+   "name": "glass-files",
+   "url": "https://github.com/HIMURAw/glass-files",
+   "text": "A GTK 4 / libadwaita file manager for GNOME, laid out like Windows 11 Explorer",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": [
+    "file-manager",
+    "gnome",
+    "gtk4",
+    "libadwaita",
+    "linux",
+    "python"
+   ]
+  },
+  {
+   "name": "glass-windows",
+   "url": "https://github.com/HIMURAw/glass-windows",
+   "text": "Cut-corner glass window frames and Windows 11 style snap layouts for GNOME Shell",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux",
+    "snap-layouts",
+    "window-manager"
+   ]
+  },
+  {
+   "name": "sarsinti",
+   "url": "https://github.com/HIMURAw/sarsinti",
+   "text": "Live earthquake map of Türkiye in your terminal. Braille-drawn, zero dependencies, AFAD / Kandilli / USGS.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "afad",
+    "braille",
+    "cli",
+    "deprem",
+    "earthquake",
+    "kandilli",
+    "map",
+    "nodejs",
+    "terminal",
+    "tui"
+   ]
+  },
+  {
+   "name": "gnome-glass-widgets",
+   "url": "https://github.com/HIMURAw/gnome-glass-widgets",
+   "text": "Desktop widgets for GNOME Shell in the same frosted glass as Dynamic Island and Glass Dock",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "glassmorphism",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux",
+    "widgets"
+   ]
+  },
+  {
+   "name": "gnome-away-lock",
+   "url": "https://github.com/HIMURAw/gnome-away-lock",
+   "text": "GNOME Shell extension: lock the screen when you walk away (camera presence check)",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux",
+    "privacy",
+    "security"
+   ]
+  },
+  {
+   "name": "gnome-glass-dock",
+   "url": "https://github.com/HIMURAw/gnome-glass-dock",
+   "text": "A frosted-glass dock for GNOME with macOS-style magnification, bouncing launches, badges and smart auto-hide.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "dock",
+    "glassmorphism",
+    "gnome",
+    "gnome-shell",
+    "gnome-shell-extension",
+    "linux"
+   ]
+  },
+  {
+   "name": "dikte",
+   "url": "https://github.com/HIMURAw/dikte",
+   "text": "Linux first voice-to-text dictation app.",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "planoo",
+   "url": "https://github.com/HIMURAw/planoo",
+   "text": "A modern SaaS platform that bridges the gap between UI designs and database architectures. Map your Figma screens directly to database schemas, write structured blueprint notes, and plan your entire software development lifecycle in one place.",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "database-design",
+    "developer-tools",
+    "figma-api",
+    "nextjs",
+    "product-management",
+    "react-flow",
+    "saas",
+    "software-architecture",
+    "tailwind-css",
+    "typescript"
+   ]
+  }
+ ]
+}
