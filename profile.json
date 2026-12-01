@@ -63,7 +63,14 @@
   "projects": {
     "source": "manual",
     "repos": ["himura-desktop", "gnome-dynamic-island", "defter", "sarsinti", "glass-files", "PX-Guard"],
-    "overrides": {},
+    "overrides": {
+      "himura-desktop": { "icon": "desktop_windows" },
+      "gnome-dynamic-island": { "icon": "notifications" },
+      "defter": { "icon": "edit_note" },
+      "sarsinti": { "icon": "earthquake" },
+      "glass-files": { "icon": "folder" },
+      "PX-Guard": { "icon": "shield" }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
