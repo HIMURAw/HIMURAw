@@ -1,29 +1,37 @@
 {
- "key": "77d5b5ed",
- "stars": 39,
- "contributions": 4302,
- "repos": 20,
+ "key": "434af2ce",
+ "stars": 36,
+ "contributions": 4328,
+ "repos": 17,
  "followers": 31,
  "languages": [
   [
    "TypeScript",
-   2526732
+   1902062
   ],
   [
    "JavaScript",
-   971680
-  ],
-  [
-   "CSS",
-   160917
+   1081801
   ],
   [
    "Python",
-   147520
+   155255
+  ],
+  [
+   "CSS",
+   145253
   ],
   [
    "HTML",
    57238
+  ],
+  [
+   "Java",
+   1615
+  ],
+  [
+   "C#",
+   1192
   ]
  ],
  "days": [
@@ -54,7 +62,7 @@
     "today": false
    },
    {
-    "c": 65,
+    "c": 68,
     "day": 27,
     "today": false
    },
@@ -96,14 +104,14 @@
     "today": false
    },
    {
-    "c": 9,
+    "c": 10,
     "day": 5,
     "today": false
    }
   ],
   [
    {
-    "c": 11,
+    "c": 12,
     "day": 6,
     "today": false
    },
@@ -113,7 +121,7 @@
     "today": false
    },
    {
-    "c": 29,
+    "c": 57,
     "day": 8,
     "today": true
    },
@@ -278,26 +286,6 @@
    ]
   },
   {
-   "name": "DevTools-AI",
-   "url": "https://github.com/HIMURAw/DevTools-AI",
-   "text": "An AI-powered developer toolkit featuring code analysis, README generation, SQL and Regex generators, commit message creation, JSON to TypeScript conversion, and more.",
-   "fork": false,
-   "stars": 3,
-   "language": "TypeScript",
-   "topics": [
-    "ai",
-    "code-analysis",
-    "developer-tools",
-    "llm",
-    "nextjs",
-    "openrouter",
-    "productivity",
-    "react",
-    "readme-generator",
-    "regex"
-   ]
-  },
-  {
    "name": "gnome-dynamic-island",
    "url": "https://github.com/HIMURAw/gnome-dynamic-island",
    "text": "A frosted-glass Dynamic Island for GNOME: control center, notifications and now playing in the middle of the top bar.",
@@ -457,26 +445,6 @@
    ]
   },
   {
-   "name": "sarsinti",
-   "url": "https://github.com/HIMURAw/sarsinti",
-   "text": "Live earthquake map of Türkiye in your terminal. Braille-drawn, zero dependencies, AFAD / Kandilli / USGS.",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "afad",
-    "braille",
-    "cli",
-    "deprem",
-    "earthquake",
-    "kandilli",
-    "map",
-    "nodejs",
-    "terminal",
-    "tui"
-   ]
-  },
-  {
    "name": "gnome-glass-widgets",
    "url": "https://github.com/HIMURAw/gnome-glass-widgets",
    "text": "Desktop widgets for GNOME Shell in the same frosted glass as Dynamic Island and Glass Dock",
@@ -538,26 +506,6 @@
     "openvino",
     "speech-to-text",
     "whisper"
-   ]
-  },
-  {
-   "name": "planoo",
-   "url": "https://github.com/HIMURAw/planoo",
-   "text": "A modern SaaS platform that bridges the gap between UI designs and database architectures. Map your Figma screens directly to database schemas, write structured blueprint notes, and plan your entire software development lifecycle in one place.",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": [
-    "database-design",
-    "developer-tools",
-    "figma-api",
-    "nextjs",
-    "product-management",
-    "react-flow",
-    "saas",
-    "software-architecture",
-    "tailwind-css",
-    "typescript"
    ]
   }
  ]
