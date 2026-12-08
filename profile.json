@@ -6,8 +6,20 @@
   "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
-  "order": ["hero", "socials", "about", "stack", "projects", "stats", "streak", "wave", "buttons"],
-  "hidden": ["wave"],
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "projects",
+    "stack",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "wave"
+  ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Umut",
@@ -15,18 +27,43 @@
     "typing": true,
     "avatarShape": "cookie12",
     "chips": [
-      { "icon": "location_on", "label": "Ankara, Türkiye" },
-      { "icon": "brand:nextdotjs", "label": "Next.js" },
-      { "icon": "brand:gnome", "label": "GNOME" }
+      {
+        "icon": "location_on",
+        "label": "Ankara, Türkiye"
+      },
+      {
+        "icon": "brand:nextdotjs",
+        "label": "Next.js"
+      },
+      {
+        "icon": "brand:gnome",
+        "label": "GNOME"
+      }
     ]
   },
   "about": {
     "title": "About me",
     "items": [
-      { "icon": "code", "label": "Full-stack developer" },
-      { "icon": "work", "label": "Software intern at Sağlık Bank" },
-      { "icon": "school", "label": "Final year, vocational high school" },
-      { "icon": "rocket_launch", "label": "Building Prokayit and Kapabil" }
+      {
+        "icon": "code",
+        "label": "17, full-stack developer from Ankara"
+      },
+      {
+        "icon": "rocket_launch",
+        "label": "Building PRO KAYIT, live in production"
+      },
+      {
+        "icon": "work",
+        "label": "Software intern at Sağlık Bank"
+      },
+      {
+        "icon": "desktop_windows",
+        "label": "Making my own glass desktop for GNOME"
+      },
+      {
+        "icon": "school",
+        "label": "Final year, vocational high school"
+      }
     ]
   },
   "stack": {
@@ -35,41 +72,74 @@
       {
         "title": "Web",
         "items": [
-          { "icon": "brand:nextdotjs", "label": "Next.js" },
-          { "icon": "brand:react", "label": "React" },
-          { "icon": "brand:typescript", "label": "TypeScript" },
-          { "icon": "brand:nodedotjs", "label": "Node.js" }
+          {
+            "icon": "brand:nextdotjs",
+            "label": "Next.js"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:nodedotjs",
+            "label": "Node.js"
+          }
         ]
       },
       {
         "title": "Data & mobile",
         "items": [
-          { "icon": "brand:mysql", "label": "MySQL" },
-          { "icon": "brand:prisma", "label": "Prisma" },
-          { "icon": "brand:expo", "label": "Expo" },
-          { "icon": "brand:python", "label": "Python" }
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:prisma",
+            "label": "Prisma"
+          },
+          {
+            "icon": "brand:expo",
+            "label": "Expo"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
         ]
       },
       {
         "title": "Desktop",
         "items": [
-          { "icon": "brand:gnome", "label": "GNOME Shell" },
-          { "icon": "brand:fedora", "label": "Fedora" },
-          { "icon": "brand:linux", "label": "Linux" }
+          {
+            "icon": "brand:gnome",
+            "label": "GNOME Shell"
+          },
+          {
+            "icon": "brand:fedora",
+            "label": "Fedora"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          }
         ]
       }
     ]
   },
   "projects": {
     "source": "manual",
-    "repos": ["himura-desktop", "gnome-dynamic-island", "defter", "sarsinti", "glass-files", "PX-Guard"],
+    "repos": [
+      "prokayit"
+    ],
     "overrides": {
-      "himura-desktop": { "icon": "desktop_windows" },
-      "gnome-dynamic-island": { "icon": "notifications" },
-      "defter": { "icon": "edit_note" },
-      "sarsinti": { "icon": "earthquake" },
-      "glass-files": { "icon": "folder" },
-      "PX-Guard": { "icon": "shield" }
+      "prokayit": {
+        "icon": "verified",
+        "text": "Field records for maintenance companies: location-checked work orders, label-scanned inspections, signed PDF reports. Live at prokayit.com."
+      }
     },
     "empty": "No description yet.",
     "fork": "Fork"
@@ -85,13 +155,30 @@
     "languages": "Languages across my repositories",
     "showLanguages": true
   },
-  "streak": { "title": "Streak", "current": "Current streak", "longest": "Longest this year", "days": "days" },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
   "socials": {
     "items": [
-      { "icon": "language", "url": "https://umutozturk.me" },
-      { "icon": "brand:gmail", "url": "mailto:umutozturk.mee@gmail.com" },
-      { "icon": "work", "url": "https://www.linkedin.com/in/umutttt" },
-      { "icon": "brand:instagram", "url": "https://instagram.com/umut.ozturk0_" }
+      {
+        "icon": "language",
+        "url": "https://umutozturk.me"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:umutozturk.mee@gmail.com"
+      },
+      {
+        "icon": "work",
+        "url": "https://www.linkedin.com/in/umutttt"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://instagram.com/umut.ozturk0_"
+      }
     ],
     "variant": "chip",
     "fill": "tonal",
@@ -99,9 +186,24 @@
   },
   "buttons": {
     "items": [
-      { "icon": "language", "label": "umutozturk.me", "url": "https://umutozturk.me", "style": "filled" },
-      { "icon": "construction", "label": "Prokayit", "url": "https://prokayit.com", "style": "tonal" },
-      { "icon": "book_2", "label": "All repositories", "url": "", "style": "tonal" }
+      {
+        "icon": "language",
+        "label": "umutozturk.me",
+        "url": "https://umutozturk.me",
+        "style": "filled"
+      },
+      {
+        "icon": "construction",
+        "label": "Prokayit",
+        "url": "https://prokayit.com",
+        "style": "tonal"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
     ],
     "card": false
   }
