@@ -6,13 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
+<a href="https://github.com/HIMURAw/prokayit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-prokayit-dark.svg"><img src="assets/project-prokayit-light.svg" width="49%" alt="prokayit"></picture></a>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
-
-<a href="https://github.com/HIMURAw/himura-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-himura-desktop-dark.svg"><img src="assets/project-himura-desktop-light.svg" width="49%" alt="himura-desktop"></picture></a>&nbsp;<a href="https://github.com/HIMURAw/gnome-dynamic-island"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-gnome-dynamic-island-dark.svg"><img src="assets/project-gnome-dynamic-island-light.svg" width="49%" alt="gnome-dynamic-island"></picture></a>
-
-<a href="https://github.com/HIMURAw/defter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-defter-dark.svg"><img src="assets/project-defter-light.svg" width="49%" alt="defter"></picture></a>&nbsp;<a href="https://github.com/HIMURAw/sarsinti"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-sarsinti-dark.svg"><img src="assets/project-sarsinti-light.svg" width="49%" alt="sarsinti"></picture></a>
-
-<a href="https://github.com/HIMURAw/glass-files"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-glass-files-dark.svg"><img src="assets/project-glass-files-light.svg" width="49%" alt="glass-files"></picture></a>&nbsp;<a href="https://github.com/HIMURAw/PX-Guard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-px-guard-dark.svg"><img src="assets/project-px-guard-light.svg" width="49%" alt="PX-Guard"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 

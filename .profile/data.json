@@ -1,8 +1,8 @@
 {
- "key": "dfaf43d0",
+ "key": "77d5b5ed",
  "stars": 39,
- "contributions": 4234,
- "repos": 19,
+ "contributions": 4302,
+ "repos": 20,
  "followers": 31,
  "languages": [
   [
@@ -11,7 +11,7 @@
   ],
   [
    "JavaScript",
-   972024
+   971680
   ],
   [
    "CSS",
@@ -108,12 +108,12 @@
     "today": false
    },
    {
-    "c": 49,
+    "c": 50,
     "day": 7,
     "today": false
    },
    {
-    "c": 5,
+    "c": 29,
     "day": 8,
     "today": true
    },
@@ -230,7 +230,7 @@
   {
    "name": "PX-Guard",
    "url": "https://github.com/HIMURAw/PX-Guard",
-   "text": "powerful Discord Guard Bot with anti-raid, anti-spam, and moderation features.",
+   "text": "A Discord guard bot: anti-raid, anti-spam and moderation, built on discord.js v14.",
    "fork": false,
    "stars": 19,
    "language": "JavaScript",
@@ -250,7 +250,7 @@
   {
    "name": "Pixel-License",
    "url": "https://github.com/HIMURAw/Pixel-License",
-   "text": "Discord bot that manages license keys for FiveM resources",
+   "text": "Self-hosted license server for game server resources, plugins and bots: licenses managed from Discord, checked over HTTP. Clients for FiveM, Minecraft, Unity, Node.js, Python.",
    "fork": false,
    "stars": 6,
    "language": "JavaScript",
@@ -258,7 +258,11 @@
     "discord-bot",
     "fivem",
     "javascript",
-    "license-manager"
+    "game-server",
+    "license-server",
+    "minecraft",
+    "nodejs",
+    "unity"
    ]
   },
   {
@@ -313,7 +317,7 @@
   {
    "name": "Portfolio",
    "url": "https://github.com/HIMURAw/Portfolio",
-   "text": "Source of umutozturk.me, my personal site (React, TypeScript, Vite)",
+   "text": "Source of umutozturk.me: my personal site. React + TypeScript + Vite, prerendered in six languages, no cookies.",
    "fork": false,
    "stars": 2,
    "language": "TypeScript",
@@ -322,7 +326,9 @@
     "portfolio",
     "react",
     "typescript",
-    "vite"
+    "vite",
+    "i18n",
+    "seo"
    ]
   },
   {
@@ -341,13 +347,37 @@
    ]
   },
   {
+   "name": "prokayit",
+   "url": "https://github.com/HIMURAw/prokayit",
+   "text": "PRO KAYIT: a field records platform for maintenance companies. Location-checked work orders, label-scanned inspections, signed PDF reports. Showcase repo; the code is private.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "field-service",
+    "fire-safety",
+    "inspection",
+    "maintenance",
+    "nextjs",
+    "saas",
+    "typescript"
+   ]
+  },
+  {
    "name": "defter",
    "url": "https://github.com/HIMURAw/defter",
    "text": "Paper notebooks for Obsidian: type in animated handwriting, draw and highlight with the mouse, on ruled pages stored as plain Markdown.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
+   "topics": [
+    "handwriting",
+    "markdown",
+    "notebook",
+    "obsidian",
+    "obsidian-plugin",
+    "typescript"
+   ]
   },
   {
    "name": "himura-desktop",
@@ -497,11 +527,18 @@
   {
    "name": "dikte",
    "url": "https://github.com/HIMURAw/dikte",
-   "text": "Linux first voice-to-text dictation app.",
+   "text": "Fork of yusufipk/dikte, a Linux-first voice dictation app, with my additions: an OpenVINO backend for the Intel NPU/iGPU, hold-to-talk, pause/resume and history search.",
    "fork": true,
    "stars": 0,
    "language": "Python",
-   "topics": []
+   "topics": [
+    "dictation",
+    "intel-npu",
+    "linux",
+    "openvino",
+    "speech-to-text",
+    "whisper"
+   ]
   },
   {
    "name": "planoo",
