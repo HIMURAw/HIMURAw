@@ -1,8 +1,8 @@
 {
- "key": "434af2ce",
+ "key": "95db7646",
  "stars": 36,
- "contributions": 4328,
- "repos": 17,
+ "contributions": 4286,
+ "repos": 16,
  "followers": 31,
  "languages": [
   [
@@ -11,19 +11,19 @@
   ],
   [
    "JavaScript",
-   1081801
-  ],
-  [
-   "Python",
-   155255
+   1130903
   ],
   [
    "CSS",
-   145253
+   112834
+  ],
+  [
+   "Python",
+   106373
   ],
   [
    "HTML",
-   57238
+   47352
   ],
   [
    "Java",
@@ -121,34 +121,59 @@
     "today": false
    },
    {
-    "c": 57,
+    "c": 69,
     "day": 8,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 9,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 67,
-  "longest": 67
+  "current": 68,
+  "longest": 68
  },
  "pins": [
   {
-   "name": "PIXEON",
-   "url": "https://github.com/HIMURAw/PIXEON",
-   "text": "Full-stack e-commerce site (Next.js, Prisma, MySQL)",
+   "name": "prokayit",
+   "url": "https://github.com/HIMURAw/prokayit",
+   "text": "PRO KAYIT: a field records platform for maintenance companies. Location-checked work orders, label-scanned inspections, signed PDF reports. Showcase repo; the code is private.",
    "fork": false,
-   "stars": 1,
-   "language": "TypeScript",
+   "stars": 0,
+   "language": null,
    "topics": [
-    "ecommerce",
-    "mysql",
+    "field-service",
+    "fire-safety",
+    "inspection",
+    "maintenance",
     "nextjs",
-    "prisma",
+    "saas",
     "typescript"
+   ]
+  },
+  {
+   "name": "claude-project-desk",
+   "url": "https://github.com/HIMURAw/claude-project-desk",
+   "text": "A plan-first way of working with Claude Code: a grill gate before any code, a Markdown project desk, an append-only worklog, a 'while I'm away' mode, and an Obsidian progress dashboard.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "kanban",
+    "obsidian",
+    "obsidian-plugin",
+    "planning",
+    "project-management",
+    "skills"
    ]
   },
   {
@@ -168,25 +193,9 @@
    ]
   },
   {
-   "name": "gnome-glass-widgets",
-   "url": "https://github.com/HIMURAw/gnome-glass-widgets",
-   "text": "Desktop widgets for GNOME Shell in the same frosted glass as Dynamic Island and Glass Dock",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": [
-    "glassmorphism",
-    "gnome",
-    "gnome-shell",
-    "gnome-shell-extension",
-    "linux",
-    "widgets"
-   ]
-  },
-  {
    "name": "himura-desktop",
    "url": "https://github.com/HIMURAw/himura-desktop",
-   "text": "A frosted glass desktop for GNOME 50: dynamic island, dock, widgets, window snapping, file manager and theme. Take all of it or only the parts you like.",
+   "text": "A frosted glass desktop for GNOME 50: dynamic island, dock, widgets, window snapping and a file manager, in eight colour themes. Take all of it or only the parts you like.",
    "fork": false,
    "stars": 0,
    "language": "Shell",
@@ -218,19 +227,23 @@
    ]
   },
   {
-   "name": "glass-windows",
-   "url": "https://github.com/HIMURAw/glass-windows",
-   "text": "Cut-corner glass window frames and Windows 11 style snap layouts for GNOME Shell",
+   "name": "PX-Guard",
+   "url": "https://github.com/HIMURAw/PX-Guard",
+   "text": "A Discord guard bot: anti-raid, anti-spam and moderation, built on discord.js v14.",
    "fork": false,
-   "stars": 0,
+   "stars": 19,
    "language": "JavaScript",
    "topics": [
-    "gnome",
-    "gnome-shell",
-    "gnome-shell-extension",
-    "linux",
-    "snap-layouts",
-    "window-manager"
+    "anti",
+    "anti-raid",
+    "discord",
+    "discord-bot",
+    "discord-guard",
+    "discord-guard-bot",
+    "discord-js",
+    "discord-js-v14",
+    "guard-bot",
+    "protection"
    ]
   }
  ],
@@ -335,6 +348,25 @@
    ]
   },
   {
+   "name": "claude-project-desk",
+   "url": "https://github.com/HIMURAw/claude-project-desk",
+   "text": "A plan-first way of working with Claude Code: a grill gate before any code, a Markdown project desk, an append-only worklog, a 'while I'm away' mode, and an Obsidian progress dashboard.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "kanban",
+    "obsidian",
+    "obsidian-plugin",
+    "planning",
+    "project-management",
+    "skills"
+   ]
+  },
+  {
    "name": "prokayit",
    "url": "https://github.com/HIMURAw/prokayit",
    "text": "PRO KAYIT: a field records platform for maintenance companies. Location-checked work orders, label-scanned inspections, signed PDF reports. Showcase repo; the code is private.",
@@ -370,7 +402,7 @@
   {
    "name": "himura-desktop",
    "url": "https://github.com/HIMURAw/himura-desktop",
-   "text": "A frosted glass desktop for GNOME 50: dynamic island, dock, widgets, window snapping, file manager and theme. Take all of it or only the parts you like.",
+   "text": "A frosted glass desktop for GNOME 50: dynamic island, dock, widgets, window snapping and a file manager, in eight colour themes. Take all of it or only the parts you like.",
    "fork": false,
    "stars": 0,
    "language": "Shell",
@@ -381,34 +413,6 @@
     "gnome",
     "gnome-shell",
     "gnome-shell-extension",
-    "linux"
-   ]
-  },
-  {
-   "name": "mor-icons",
-   "url": "https://github.com/HIMURAw/mor-icons",
-   "text": "Papirus recoloured to the Mor violet",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "gnome",
-    "icon-theme",
-    "linux",
-    "papirus"
-   ]
-  },
-  {
-   "name": "mor-theme",
-   "url": "https://github.com/HIMURAw/mor-theme",
-   "text": "GTK + GNOME Shell theme from the Dynamic Island palette",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": [
-    "gnome",
-    "gnome-shell-theme",
-    "gtk-theme",
     "linux"
    ]
   },
