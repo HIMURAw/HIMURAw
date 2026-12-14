@@ -1,7 +1,7 @@
 {
- "key": "7ef0b039",
+ "key": "df7c8720",
  "stars": 36,
- "contributions": 4456,
+ "contributions": 4497,
  "repos": 16,
  "followers": 31,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "JavaScript",
-   1204950
-  ],
-  [
-   "CSS",
-   132211
+   1278813
   ],
   [
    "Python",
-   106373
+   207471
+  ],
+  [
+   "CSS",
+   142798
   ],
   [
    "HTML",
@@ -111,11 +111,15 @@
   ],
   [
    {
-    "c": 22,
+    "c": 67,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -148,7 +152,7 @@
   {
    "name": "claude-project-desk",
    "url": "https://github.com/HIMURAw/claude-project-desk",
-   "text": "A plan-first way of working with Claude Code: a grill gate before any code, a Markdown project desk, an append-only worklog, a 'while I'm away' mode, and an Obsidian progress dashboard.",
+   "text": "Plan first, then let Claude Code build. A skill that works from a written plan, and an Obsidian dashboard with task trees, work hours, decisions and reports.",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -161,7 +165,8 @@
     "obsidian-plugin",
     "planning",
     "project-management",
-    "skills"
+    "skills",
+    "ai-coding"
    ]
   },
   {
@@ -338,7 +343,7 @@
   {
    "name": "claude-project-desk",
    "url": "https://github.com/HIMURAw/claude-project-desk",
-   "text": "A plan-first way of working with Claude Code: a grill gate before any code, a Markdown project desk, an append-only worklog, a 'while I'm away' mode, and an Obsidian progress dashboard.",
+   "text": "Plan first, then let Claude Code build. A skill that works from a written plan, and an Obsidian dashboard with task trees, work hours, decisions and reports.",
    "fork": false,
    "stars": 0,
    "language": "JavaScript",
@@ -351,7 +356,8 @@
     "obsidian-plugin",
     "planning",
     "project-management",
-    "skills"
+    "skills",
+    "ai-coding"
    ]
   },
   {
