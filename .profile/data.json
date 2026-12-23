@@ -1,5 +1,5 @@
 {
- "key": "ca8bc548",
+ "key": "1dcaf109",
  "stars": 39,
  "contributions": 4998,
  "repos": 16,
@@ -123,9 +123,13 @@
    {
     "c": 309,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
