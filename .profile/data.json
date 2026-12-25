@@ -1,6 +1,6 @@
 {
- "key": "eda1d862",
- "stars": 39,
+ "key": "891984b",
+ "stars": 40,
  "contributions": 5078,
  "repos": 16,
  "followers": 31,
@@ -133,9 +133,13 @@
    {
     "c": 9,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -166,7 +170,7 @@
    "url": "https://github.com/HIMURAw/claude-project-desk",
    "text": "Plan first, then let Claude Code build. A skill that works from a written plan, and an Obsidian dashboard with task trees, work hours, decisions and reports.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "JavaScript",
    "topics": [
     "ai-agents",
@@ -321,6 +325,26 @@
    ]
   },
   {
+   "name": "claude-project-desk",
+   "url": "https://github.com/HIMURAw/claude-project-desk",
+   "text": "Plan first, then let Claude Code build. A skill that works from a written plan, and an Obsidian dashboard with task trees, work hours, decisions and reports.",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "kanban",
+    "obsidian",
+    "obsidian-plugin",
+    "planning",
+    "project-management",
+    "skills",
+    "ai-coding"
+   ]
+  },
+  {
    "name": "Portfolio",
    "url": "https://github.com/HIMURAw/Portfolio",
    "text": "Source of umutozturk.me: my personal site. React + TypeScript + Vite, prerendered in six languages, no cookies.",
@@ -335,26 +359,6 @@
     "vite",
     "i18n",
     "seo"
-   ]
-  },
-  {
-   "name": "claude-project-desk",
-   "url": "https://github.com/HIMURAw/claude-project-desk",
-   "text": "Plan first, then let Claude Code build. A skill that works from a written plan, and an Obsidian dashboard with task trees, work hours, decisions and reports.",
-   "fork": false,
-   "stars": 1,
-   "language": "JavaScript",
-   "topics": [
-    "ai-agents",
-    "claude",
-    "claude-code",
-    "kanban",
-    "obsidian",
-    "obsidian-plugin",
-    "planning",
-    "project-management",
-    "skills",
-    "ai-coding"
    ]
   },
   {
